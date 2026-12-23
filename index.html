@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tabelas Barreto Imóveis</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* Barreto Imóveis: carmim e cinza da logo, com branco */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161512);--ink:light-dark(#1a1813,#f6f2e6);--soft:light-dark(#5d584b,#b9b29d);--line:light-dark(#d9d4c5,#3b382f);--card:light-dark(#fff,#211f1a);--sun:#c72243;--night:#2b2a2c;--red:light-dark(#a35200,#ffb066)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0;font-weight:700}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+a,button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #2467d6;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.brand{background:#fff;padding-block:10px}.brand img{display:block;height:64px;width:auto}
+header{background:var(--sun);color:#fff;position:relative;overflow:hidden}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;position:relative}
+header .t{padding:44px 0 40px}
+h1{font-size:clamp(38px,6vw,56px);text-wrap:balance}
+header p{margin:12px 0 0;font-size:17px;max-width:44ch}
+header svg{display:block;width:100%;height:auto}
+@media(max-width:640px){header .in{grid-template-columns:minmax(0,1fr);gap:0}header .t{padding:30px 0 12px}header svg{max-height:150px}}
+</style>
+<div class="brand band"><div class="in"><img alt="Barreto Imóveis" src="data:image/webp;base64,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"></div></div>
+<header class="band"><div class="in">
+<div class="t"><h1>Tabelas dos lançamentos</h1><p>Ache o empreendimento, confira a faixa de valor e abra a tabela direto no Drive.</p></div>
+<svg viewBox="0 0 560 230" aria-hidden="true">
+<g fill="#a91a35"><path d="M20 230V120h70v110zM470 230V96h80v134zM240 230V70h60v160z"/></g>
+<path fill="#ffffff" d="M110 230V62h92v168z"/><path fill="#d9d6d8" d="M202 62l24 14v154h-24z"/>
+<path fill="#ffffff" d="M320 230V104h104v126z"/><path fill="#d9d6d8" d="M424 104l22 12v114h-22z"/>
+<g id="win" fill="#1a1813"></g>
+<path fill="#8b8889" d="M226 230v-46l36-28 36 28v46z"/><path fill="#1a1813" d="M218 188l44-36 44 36-6 7-38-30-38 30zM252 230v-26h20v26z"/>
+<g stroke="#1a1813" stroke-width="5" fill="none"><path d="M382 104V14M300 28h168M382 14l-70 14M382 14l74 14M330 28v34"/></g><path fill="#1a1813" d="M318 62h24v14h-24z"/>
+<path fill="#1a1813" d="M0 226h560v4H0z"/>
+</svg></div></header>
+
+<style>
+.tools{background:var(--night);color:#f6f2e6;padding-block:16px}
+.tools .in{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:10px}
+.tools label{font-size:14px;display:grid;gap:4px}
+.tools input,.tools select{height:46px;width:100%;border:0;border-radius:4px;padding:0 12px;background:#fff;color:#1a1813;font-size:16px;color-scheme:light}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:20px 4px}
+.bar button{height:44px;padding:0 16px;border:1.5px solid var(--ink);background:none;border-radius:4px;cursor:pointer;font-weight:500}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#n{margin-left:auto;color:var(--soft)}
+@media(max-width:900px){.tools .in{grid-template-columns:repeat(2,minmax(0,1fr))}.tools label:first-child{grid-column:1/-1}#n{margin-left:0;width:100%}}
+</style>
+<section class="tools band" aria-label="Filtros"><div class="in">
+<label>Buscar<input id="q" type="search" placeholder="Nome, construtora ou bairro" autocomplete="off"></label>
+<label>Mês da tabela<select id="mes"></select></label>
+<label>Cidade<select id="city"><option value="">Todas</option></select></label>
+<label>Valor até<select id="max"><option value="">Qualquer valor</option><option value="200000">R$ 200 mil</option><option value="350000">R$ 350 mil</option><option value="400000">R$ 400 mil</option><option value="500000">R$ 500 mil</option><option value="700000">R$ 700 mil</option><option value="1000000">R$ 1 milhão</option></select></label>
+<label>Ordenar<select id="sort"><option value="nome">Nome</option><option value="preco">Menor valor</option><option value="data">Tabela mais recente</option></select></label>
+</div></section>
+
+<style>
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;padding-block:16px 44px}
+article{background:var(--card);border:1.5px solid var(--line);border-radius:6px;display:flex;flex-direction:column;padding:20px}
+article h2{font-size:28px}
+.loc{color:var(--soft);margin:4px 0 14px}
+.price{font:700 25px/1.15 "Barlow Condensed","Arial Narrow",sans-serif;margin:0}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:12px 0;font-size:15px}
+dt{color:var(--soft)}dd{margin:0;text-align:right;font-weight:500}
+.old{color:var(--red)}
+.note{font-size:14px;color:var(--soft);margin:0 0 14px}
+.files{margin-top:auto;display:grid;gap:8px}
+.f{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px}
+.f a,.f button{min-height:46px;display:flex;align-items:center;justify-content:center;border-radius:4px;padding:4px 14px;text-decoration:none;cursor:pointer;font-weight:600;font-size:15px;line-height:1.2}
+.f .open{background:var(--sun);color:#fff}.f .open:hover{background:#a01832}
+.f .alt{border:1.5px solid var(--line);background:none;font-weight:500}.f .alt:hover{border-color:var(--ink)}
+.wait{border-style:dashed}.back{min-height:46px;border:1.5px solid var(--ink);background:none;border-radius:4px;font-weight:600;cursor:pointer}
+.none{grid-column:1/-1;padding:40px 0;font-size:18px}
+.none button{height:44px;padding:0 16px;border:0;border-radius:4px;background:var(--sun);color:#fff;font-weight:600;cursor:pointer}
+footer{background:var(--sun);color:#fff;padding-block:28px}
+footer .in{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+footer p{margin:0;max-width:64ch}
+footer a{background:var(--night);color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:4px}
+</style>
+<main class="band"><div class="in">
+<div class="bar"><div id="kinds" role="group" aria-label="Tipo de imóvel" style="display:flex;flex-wrap:wrap;gap:8px"></div><span id="n" role="status"></span></div>
+<div id="list"></div>
+</div></main>
+<footer class="band"><div class="in"><p>Valores e disponibilidade valem para a data de cada tabela e podem mudar sem aviso. Confirme com a construtora antes de fazer a proposta.</p></div></footer>
+
+<script>
+{
+// COMO ATUALIZAR: cada empreendimento tem uma linha por mês em "tabs". pasta = mês da pasta do Drive (AAAA-MM).
+// Mês novo: ACRESCENTE uma linha em tabs, sem apagar as anteriores. data = data de referência escrita na tabela (AAAA-MM-DD; mes:1 se ela só diz o mês).
+// O site mostra a tabela do mês atual; se ela ainda não existe, o cartão diz que a tabela não foi salva e oferece a do mês anterior.
+const DATA=[
+{nome:'Brisas do Japi',const:'VVC Construtora',bairro:'Medeiros',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:333300,max:585500,area:'34 a 66 m²',disp:'57 unidades',data:'2026-11-21',arq:[['Tabela','1M-PjH7QCy3YVtHJAfwg8xsfVtPa6Cwi0']]}
+]},
+{nome:'Gran Vic Nexus',const:'VIC Engenharia',bairro:'',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:362000,max:386200,area:'43 m²',disp:'3 unidades',data:'2026-11-25',nota:'Preços da tabela de 05/11.',arq:[['Tabela','1AFBw_dCBT90iL1TzeVJ7Hj8JPnd9UyZB']]}
+]},
+{nome:'Gran Vic Niágara',const:'VIC Engenharia',bairro:'Loteamento Banespa',cidade:'Vinhedo',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:420300,max:482300,area:'55,12 a 68,97 m²',disp:'84 unidades',data:'2026-11-09',arq:[['Tabela','19nTzAKFF4zmXI4sgnT734CWhc-29pbd9']]}
+]},
+{nome:'Lumy Art Jundiaí',const:'Lumy Incorporadora',bairro:'Engordadouro',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:390000,max:959998,area:'42,35 a 111,24 m²',disp:'A confirmar',data:'2026-11-24',nota:'A tabela lista 176 apartamentos e não marca os vendidos.',arq:[['Tabela','1mrChPZG9CD40oCMDyEnNRzBvxr58NBQX']]}
+]},
+{nome:'Novo Jardim São Francisco',const:'Sinco Engenharia',bairro:'',cidade:'Campo Limpo Paulista',tipo:'Lote',tabs:[
+  {pasta:'2026-12',min:146868.17,max:329243.20,area:'160 a 339,98 m²',disp:'112 lotes na tabela',data:'2026-12-01',mes:1,arq:[['1ª fase residencial','14bET1WCpdbXpJ1OqlOo40csKVxIhs9s5'],['1ª fase misto','1HMiPJBmD2nATibG-Pxs6ju6-xCQHLAWw'],['2ª fase residencial','1WrJhdc2PhstmQI2BlZXoYri-fdyB0U_K'],['2ª fase misto','1klAAasEbLPCz-DDDBsl3SvjKoMNCmYpq']]}
+]},
+{nome:'Portal dos Ipês',const:'VVC Construtora',bairro:'Jardim do Lírio',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:339900,max:386300,area:'45,48 a 50,65 m²',disp:'180 unidades',data:'2026-12-20',nota:'11 unidades ainda estão sem preço na tabela.',arq:[['Tabela','14j-0xOolhXq5p9j6VMGU7vtpoi2r9IRa']]}
+]},
+{nome:'Portal dos Lírios',const:'VVC Construtora',bairro:'Caxambu',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:339900,max:386300,area:'45,48 a 50,65 m²',disp:'180 unidades',data:'2026-12-20',nota:'Preços de referência, iguais aos do Portal dos Ipês, até sair a tabela própria.',arq:[['Tabela','1KVralBATlz6pu186Xo4yTeKJbcclPdN-']]}
+]},
+{nome:'Reserva dos Lagos',const:'',bairro:'',cidade:'Jundiaí',tipo:'Lote',tabs:[
+  {pasta:'2026-12',min:355597.39,max:827633.57,area:'148,33 a 345,23 m²',disp:'43 lotes na tabela',data:'2026-11-10',nota:'Entrada de 20% e saldo em até 144 vezes.',arq:[['Tabela','1T18O1rv8nCtaQ6CJ8MalAUXhnT3_wGUK']]}
+]},
+{nome:'Smart Apê Medeiros',const:'Grupo Zarin',bairro:'Medeiros',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:326000,max:360000,area:'47,32 a 50,27 m²',disp:'89 unidades',data:'2026-12-10',arq:[['Tabela','1XCXbVzHx-94anaVxtOyPDTAyMFJVyIll']]}
+]},
+{nome:'Vale do Bosque Jundiaí',const:'Conceito Viver',bairro:'Castanho',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:322300,max:390000,area:'40 a 54,14 m²',disp:'267 unidades',data:'2026-12-21',arq:[['Tabela','1TdjZMUSwGZgyM-_BR7T9J03vSUcM3ECB']]}
+]},
+{nome:'Villagio dos Eucaliptos',const:'Emccamp Residencial',bairro:'Medeiros',cidade:'Jundiaí',tipo:'Casa',tabs:[
+  {pasta:'2026-12',min:513900,max:525400,area:'99,23 a 109,45 m²',disp:'39 casas',data:'2026-11-04',nota:'Preço já com a campanha de desconto. A área inclui o terreno da casa.',arq:[['Tabela','10F6dx-UxxQqlFUjFafXkDXBQY-k9ChYa']]}
+]},
+{nome:'Vistta Castanho',const:'',bairro:'Castanho',cidade:'Jundiaí',tipo:'Lote',tabs:[
+  {pasta:'2026-12',min:281295,max:878377.13,area:'126 a 393,45 m²',disp:'31 lotes na tabela',data:'2026-12-01',nota:'Entrada de 20%, saldo em 140 parcelas e 12 intermediárias.',arq:[['Tabela','1I0lolFA3Q426p7H-nCD9vhsqeS9DwMIs']]}
+]},
+{nome:'Allegrato Residencial',const:'Santa Angela',bairro:'',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:361415.57,max:545623.92,area:'55,12 a 64,62 m²',disp:'243 na tabela',data:'2026-12-01',nota:'Vagas avulsas de R$ 20 mil a R$ 30 mil, em tabela própria.',arq:[['Torre A','1lePqlI_CfXTN9--G72aNrxrnHF2C9izQ'],['Torre B','1Pe_Bn0kCHGAY4Z1IcxaQS-KFisfNZz_a'],['Torre C','1ohBv8o3SQUlcYlkwoj7QQuRWE8akyWc-'],['Vagas','1usg0NK9wmb5viwFnulvblu4s3zTG7Nxh']]}
+]},
+{nome:'Gioviale Residencial',const:'Santa Angela',bairro:'Medeiros',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:363404.45,max:464252.84,area:'53,15 a 68,20 m²',disp:'8 na tabela',data:'2026-12-01',nota:'Vagas avulsas de R$ 15 mil a R$ 24 mil, em tabela própria.',arq:[['Torre C','1wAmkGM9bhdGXWKYfBjR3hmp0olKVAtvC'],['Torre D','1sdrk0U42-mTE6Ox04imM4zhjAva9X9Lm'],['Vagas','1qkka22iVv1Jr8-CQzNIiNYGM5s6mdcob']]}
+]},
+{nome:'Jardins do Horto',const:'Santa Angela',bairro:'Horto Florestal',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:728717.71,max:988449.01,area:'72,19 a 95,32 m²',disp:'58 na tabela',data:'2026-12-01',arq:[['Torre A','1DErRUB1Zmul0nZxkLp0hJCULv1R1TtAf'],['Torre B','1mZB3i7dqIlQTt2BpnNLDLFFisbsM_BPR']]}
+]},
+{nome:'Portal dos Lagos',const:'Santa Angela',bairro:'Corrupira',cidade:'Jundiaí',tipo:'Lote',tabs:[
+  {pasta:'2026-12',min:584223.41,max:1482826.29,area:'420 a 908,61 m²',disp:'71 lotes na tabela',data:'2026-10-01',arq:[['Tabela','1VIJDL6cy_Bf6WZUHH4eoedqmnsiwBaPk']]}
+]},
+{nome:'Reserva Castanheira',const:'Santa Angela',bairro:'Medeiros',cidade:'Jundiaí',tipo:'Lote',tabs:[
+  {pasta:'2026-12',min:464740.87,max:1169585.45,area:'250 a 719,04 m²',disp:'21 lotes na tabela',data:'2026-12-01',arq:[['Tabela','1vqhiK0A3IE5lkxCviJluUnXJjPg8cSIS']]}
+]},
+{nome:'Resort Prime Santa Angela',const:'Santa Angela',bairro:'Engordadouro',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:949997.28,max:1031831.3,area:'94,49 a 110,29 m²',disp:'21 na tabela',data:'2026-12-01',arq:[['Torre A','1wx7m45l2pJd1axlD5KMarOdpWeQjQAOp'],['Torre B','1xm6XaDrjdHRg6XDUlpLhKU2KnBIUDWMj'],['Torre C','1N7nWKZAhWk6-s5I3Mvn-8Qs2GvADcke9'],['Torre D','1o-nm-g2Y3IZUCdTUwC2daaRtHkIxBeQr']]}
+]},
+{nome:'Residencial Vigore',const:'Santa Angela',bairro:'Colônia',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:401488.64,max:445237.75,area:'53,27 a 54,70 m²',disp:'38 na tabela',data:'2026-12-01',nota:'Vagas avulsas de R$ 20 mil a R$ 27 mil, em tabela própria.',arq:[['Torre A','1WdAZf2B8JqjCP4yUT63NxyHbWiCpNRdR'],['Torre B','1spZasApU0O8qxKUI9IB3m52Gv6SgMquV'],['Torre C','1uCSHkuTOFSHLtzcURRyjZxUs2n87oNCs'],['Vagas','1EP6c2OdLI02LtwbW4R-5akQXWJfkTum3']]}
+]},
+{nome:'Santorini Santa Angela',const:'Santa Angela',bairro:'Jardim Bonfiglioli',cidade:'Jundiaí',tipo:'Apartamento',tabs:[
+  {pasta:'2026-12',min:1028911.99,max:1437155.64,area:'83,81 a 129,38 m²',disp:'83 na tabela',data:'2026-12-01',arq:[['Torre A','1jk30jkqfwPoRGsjiLGJhqQH4W4p1X78q'],['Torre B','1DTB6SJx_PQ-UQRg3JEqjPX9knCTXF-eK']]}
+]}
+];
+const $=i=>document.getElementById(i),url=i=>'https://drive.google.com/file/d/'+i+'/view',dl=i=>'https://drive.google.com/uc?export=download&id='+i;
+const nz=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+// Busca tolerante: ignora acento, letra dobrada e pequenos erros de digitação
+const sq=s=>nz(s).replace(/[^a-z0-9 ]/g,' ').replace(/([a-z])\1+/g,'$1').trim();
+const SIN={Lote:'lote terreno loteamento',Casa:'casa sobrado condominio',Apartamento:'apartamento apto ape predio'};
+const txt=d=>sq([d.nome,d.const,d.bairro,d.cidade,SIN[d.tipo],...d.arq.map(a=>a[0])].join(' '));
+const dist=(a,b)=>{let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!=b[j-1]));p=c}return p[b.length]};
+const near=(w,t)=>{const k=w.length<4?0:w.length<7?1:2;return t.split(' ').some(x=>x.startsWith(w)||k&&[x,x.slice(0,w.length)].some(y=>dist(w,y)<=k))};
+const SKIP=/^(de|do|da|dos|das|e|o|a|os|as|tabela|tabelas)$/;
+const brl=v=>v<1e6?'R$ '+Math.floor(v/1000)+' mil':'R$ '+(Math.floor(v/1e4)/100).toLocaleString('pt-BR',{minimumFractionDigits:2})+' mi';
+const M=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const now=new Date(),hoje=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
+const nm=k=>{const[y,m]=k.split('-');return M[m-1]+' de '+y};
+const pick=(d,k)=>{const t=d.tabs.filter(t=>t.pasta<=k).sort((a,b)=>b.pasta.localeCompare(a.pasta))[0];return t&&{...d,...t}};
+const when=d=>{const[y,m,x]=d.data.split('-');return d.mes?M[m-1]+' de '+y:`${x}/${m}/${y}`};
+const old=(d,k)=>d.data.slice(0,7)<k;
+let kind='';
+$('win').innerHTML=[[122,78,4,6],[334,120,5,4]].map(([x,y,c,r])=>Array.from({length:c*r},(_,i)=>`<path d="M${x+i%c*18} ${y+(i/c|0)*24}h10v13h-10z"/>`).join('')).join('');
+$('mes').innerHTML=[...new Set([hoje,...DATA.flatMap(d=>d.tabs.map(t=>t.pasta))])].filter(k=>k<=hoje).sort().reverse().map(k=>`<option value="${k}">${nm(k)[0].toUpperCase()+nm(k).slice(1)}${k==hoje?' (atual)':''}</option>`).join('');
+$('city').insertAdjacentHTML('beforeend',[...new Set(DATA.map(d=>d.cidade))].sort().map(c=>`<option>${c}</option>`).join(''));
+$('kinds').innerHTML=[['','Todos'],['Apartamento','Apartamentos'],['Casa','Casas'],['Lote','Lotes']].map(([v,t])=>`<button type="button" data-k="${v}" aria-pressed="${!v}">${t}</button>`).join('');
+const falta=(d,k)=>`<article class="wait"><h2>${d.nome}</h2><p class="loc">${[d.const,[d.bairro,d.cidade].filter(Boolean).join(', ')].filter(Boolean).join(' · ')}</p>
+<p class="price old">Tabela de ${nm(k)} ainda não foi salva</p><p class="note" style="margin-top:10px">A última que temos é a de ${nm(d.pasta)}. Os valores podem ter mudado.</p>
+<div class="files"><button type="button" class="back" data-m="${d.pasta}">Ver a de ${nm(d.pasta)}</button></div></article>`;
+const card=(d,k)=>d.pasta<k?falta(d,k):`<article><h2>${d.nome}</h2><p class="loc">${[d.const,[d.bairro,d.cidade].filter(Boolean).join(', ')].filter(Boolean).join(' · ')}</p>
+<p class="price">${brl(d.min)} a ${brl(d.max)}</p>
+<dl><dt>Tipo</dt><dd>${d.tipo}</dd><dt>Área</dt><dd>${d.area}</dd><dt>Disponível</dt><dd>${d.disp}</dd><dt>Tabela de</dt><dd${old(d,k)?' class="old"':''}>${when(d)}${old(d,k)?' (mês anterior)':''}</dd></dl>
+${d.nota?`<p class="note">${d.nota}</p>`:''}
+<div class="files">${d.arq.map(([t,i])=>{const n=d.nome+(t=='Tabela'?'':', '+t);return `<div class="f"><a class="open" href="${url(i)}" target="_blank" rel="noopener" aria-label="Abrir tabela: ${n}">${t=='Tabela'?'Abrir tabela':t}</a><a class="alt" href="${dl(i)}" target="_blank" rel="noopener" aria-label="Baixar: ${n}">Baixar</a><button type="button" class="alt" data-c="${url(i)}" aria-label="Copiar link: ${n}">Copiar</button></div>`}).join('')}</div></article>`;
+const draw=()=>{
+ const ws=sq($('q').value).split(' ').filter(w=>w&&!SKIP.test(w)),c=$('city').value,mx=+$('max').value,s=$('sort').value,k=$('mes').value;
+ const base=DATA.map(d=>pick(d,k)).filter(d=>d&&(!kind||d.tipo==kind)&&(!c||d.cidade==c)&&(!mx||d.min<=mx));
+ let r=base.filter(d=>ws.every(w=>txt(d).includes(w))),ap=false;
+ if(!r.length&&ws.length){r=base.filter(d=>ws.every(w=>near(w,txt(d))));ap=r.length>0}
+ r.sort((a,b)=>s=='preco'?a.min-b.min:s=='data'?b.data.localeCompare(a.data):a.nome.localeCompare(b.nome,'pt-BR'));
+ $('n').textContent=r.length+(r.length==1?' empreendimento':' empreendimentos')+(ap?' com nome parecido':'');
+ const f=r.filter(d=>d.pasta<k).length;if(f)$('n').textContent+=' · '+f+' sem tabela de '+nm(k);
+ $('list').innerHTML=r.map(d=>card(d,k)).join('')||'<div class="none"><p>'+(ws.length?'Tabela ainda não salva, ou nome diferente. Confira o nome e os filtros.':'Nenhum empreendimento com esses filtros.')+'</p><button type="button" id="clr">Limpar filtros</button></div>';
+};
+const setKind=k=>{kind=k;document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==k))};
+for(const i of['q','mes','city','max','sort'])$(i).addEventListener('input',draw);
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if('k' in b.dataset){setKind(b.dataset.k);draw()}
+ else if(b.id=='clr'){$('q').value=$('city').value=$('max').value='';setKind('');draw()}
+ else if(b.dataset.m){$('mes').value=b.dataset.m;draw()}
+ else if(b.dataset.c){try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copiado'}catch{b.textContent='Não deu'}setTimeout(()=>b.textContent='Copiar',1800)}
+});
+draw();
+}
+</script>
+</body>
+</html>
